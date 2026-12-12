@@ -84,6 +84,8 @@ https://www.predictasearch.com
 
 ```
 
+[UserSearch](https://usersearch.com/) provides username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.
+
 ```
 ### OSINT collections
 
