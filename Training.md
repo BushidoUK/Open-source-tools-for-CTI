@@ -10,3 +10,4 @@
 - Introduction to Malware Binary Triage - https://training.invokere.com/course/imbt
 - How DNS Works - https://www.nslookup.io/dns-course
 - Cybrary - https://cybrary.it 
+- CTI Academy - https://ctiacademy.io
